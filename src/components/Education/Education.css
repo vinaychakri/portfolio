@@ -1,0 +1,300 @@
+.education-section {
+  background: #1f2937;
+  padding: 4rem 0;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 3rem;
+  justify-items: center;
+}
+
+.parent {
+  width: 590px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+@media (max-width: 768px) {
+  .parent {
+    width: 290px;
+    height: 300px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .parent {
+    width: 400px;
+    height: 300px;
+  }
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #0d9488 0%, #134e4a 100%);
+  transition: all 0.5s ease-in-out;
+  transform-style: preserve-3d;
+  box-shadow:
+    rgba(13, 148, 136, 0) 40px 50px 25px -40px,
+    rgba(13, 148, 136, 0.2) 0px 25px 25px -5px;
+}
+
+.glass {
+  transform-style: preserve-3d;
+  position: absolute;
+  inset: 8px;
+  border-radius: 55px;
+  border-top-right-radius: 100%;
+  background: linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.349) 0%,
+    rgba(255, 255, 255, 0.815) 100%
+  );
+  transform: translate3d(0px, 0px, 25px);
+  border-left: 1px solid white;
+  border-bottom: 1px solid white;
+  transition: all 0.5s ease-in-out;
+}
+
+.content {
+  padding: 100px 60px 0px 30px;
+  transform: translate3d(0, 0, 26px);
+}
+
+.content .title {
+  display: block;
+  color: #0a0909;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.content .text {
+  display: block;
+  color: rgba(15, 15, 14, 0.8);
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.content .details {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.content .detail {
+  font-size: 16px;
+  color: rgba(15, 15, 14, 0.9);
+  font-weight: 600;
+}
+
+.content .coursework {
+  font-size: 14px;
+  color: rgba(15, 15, 14, 0.7);
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+.logo {
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform-style: preserve-3d;
+}
+
+.logo .circle {
+  display: block;
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 40%;
+  top: 0;
+  right: 0;
+  box-shadow: #999895 -10px 10px 20px 0px;
+  backdrop-filter: blur(5px);
+  background: rgba(13, 148, 136, 0.2);
+  transition: all 0.5s ease-in-out;
+}
+
+.logo .circle1 {
+  width: 200px;
+  transform: translate3d(0, 0, 20px);
+  top: 8px;
+  right: 8px;
+}
+
+.logo .circle2 {
+  width: 160px;
+  transform: translate3d(0, 0, 40px);
+  top: 15px;
+  right: 15px;
+  backdrop-filter: blur(1px);
+  transition-delay: 0.4s;
+}
+
+.logo .circle3 {
+  width: 120px;
+  transform: translate3d(0, 0, 60px);
+  top: 25px;
+  right: 25px;
+  transition-delay: 0.8s;
+}
+
+.logo .circle4 {
+  width: 80px;
+  transform: translate3d(0, 0, 80px);
+  top: 35px;
+  right: 35px;
+  transition-delay: 1.2s;
+}
+
+.logo .circle5 {
+  width: 50px;
+  transform: translate3d(0, 0, 100px);
+  top: 45px;
+  right: 45px;
+  display: grid;
+  place-content: center;
+  transition-delay: 1.6s;
+}
+
+.logo .circle5 .svg {
+  width: 30px;
+  height: 30px;
+  fill: white;
+}
+
+.parent:hover .card {
+  transform: rotate3d(1, 1, 0, 30deg);
+  box-shadow:
+    rgba(13, 148, 136, 0.3) 30px 50px 25px -40px,
+    rgba(13, 148, 136, 0.1) 0px 25px 30px 0px;
+}
+
+.parent:hover .card .logo .circle2 {
+  transform: translate3d(0, 0, 60px);
+}
+
+.parent:hover .card .logo .circle3 {
+  transform: translate3d(0, 0, 80px);
+}
+
+.parent:hover .card .logo .circle4 {
+  transform: translate3d(0, 0, 100px);
+}
+
+.parent:hover .card .logo .circle5 {
+  transform: translate3d(0, 0, 120px);
+}
+
+@media (max-width: 768px) {
+  .parent {
+    width: 290px;
+    height: 300px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 80px 30px 0px 20px;
+  }
+
+  .content .title {
+    font-size: 16px;
+  }
+
+  .content .text {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+
+  .content .detail {
+    font-size: 12px;
+  }
+
+  .content .coursework {
+    font-size: 11px;
+  }
+
+  .logo .circle1 {
+    width: 170px;
+    top: 8px;
+    right: 8px;
+  }
+
+  .logo .circle2 {
+    width: 140px;
+    top: 10px;
+    right: 10px;
+  }
+
+  .logo .circle3 {
+    width: 110px;
+    top: 17px;
+    right: 17px;
+  }
+
+  .logo .circle4 {
+    width: 80px;
+    top: 23px;
+    right: 23px;
+  }
+
+  .logo .circle5 {
+    width: 50px;
+    top: 30px;
+    right: 30px;
+  }
+}
+
+.education-section .parent {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.education-section.animate .parent {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.education-section.animate .parent:nth-child(1) {
+  transition-delay: 0.2s;
+}
+
+.education-section.animate .parent:nth-child(2) {
+  transition-delay: 0.4s;
+}
+
+.parent.hovered .card {
+  transform: rotate3d(1, 1, 0, 30deg);
+  box-shadow:
+    rgba(13, 148, 136, 0.3) 30px 50px 25px -40px,
+    rgba(13, 148, 136, 0.1) 0px 25px 30px 0px;
+}
+
+.parent.hovered .card .logo .circle2 {
+  transform: translate3d(0, 0, 60px);
+}
+
+.parent.hovered .card .logo .circle3 {
+  transform: translate3d(0, 0, 80px);
+}
+
+.parent.hovered .card .logo .circle4 {
+  transform: translate3d(0, 0, 100px);
+}
+
+.parent.hovered .card .logo .circle5 {
+  transform: translate3d(0, 0, 120px);
+}
